@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: rgb(248 250 252);
+  color: rgb(15 23 42);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html.dark body {
+  background-color: rgb(2 6 23);
+  color: rgb(255 255 255);
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+input,
+textarea,
+select {
+  color: inherit;
+  background-color: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #94a3b8;
+}
+
+a,
+button {
+  transition: all 0.2s ease;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}

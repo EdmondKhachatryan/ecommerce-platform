@@ -1,0 +1,10 @@
+node_modules
+.next
+dist
+.env
+coverage
+*.log
+.prisma
+ecommerce-backend/dev.db-journal
+ecommerce-backend/dev.db-wal
+ecommerce-backend/dev.db-shm

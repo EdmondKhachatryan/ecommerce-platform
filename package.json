@@ -1,0 +1,10 @@
+{
+  "name": "ecommerce-fullstack",
+  "private": true,
+  "scripts": {
+    "dev": "npx concurrently \"npm run dev --prefix ecommerce-backend\" \"npm run dev --prefix ecommerce-frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
