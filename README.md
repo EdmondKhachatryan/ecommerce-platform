@@ -85,6 +85,8 @@ cd ecommerce-platform
 ```
 cd ecommerce-backend
 npm install
+npm run db:setup
+npm run dev
 ```
 
 #### Frontend
